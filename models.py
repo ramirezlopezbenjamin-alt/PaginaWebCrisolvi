@@ -19,7 +19,7 @@ escuela_crisolvi = Establecimiento(
     telefono="223331585",
     correo="ecrisolvi@gmail.com",
     directora="Carol Acuña Bravo",
-    jornada="Lunes a Viernes de 08:00 a 13:00 hrs",
+    jornada="Lunes a Viernes de 08:00 a 14:00 hrs",
     facebook_url="https://www.facebook.com/crisolvi.crisolvi/"
 )
 

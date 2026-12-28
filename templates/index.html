@@ -50,8 +50,9 @@
                 Atención especializada y personalizada para estudiantes de <strong>6 a 16 años</strong> con multidéficit, Trastorno del Espectro Autista (TEA) en Arica.
             </p>
             <div class="mt-4">
-                <a href="#admision" class="btn btn-light btn-lg fw-semibold me-2">Requisitos de Matrícula</a>
+               
                 <a href="{{ escuela.facebook_url }}" target="_blank" class="btn btn-outline-light btn-lg">Facebook Oficial</a>
+                <a href="{{ escuela.instagram_url }}" target="_blank" class="btn btn-outline-light btn-lg">Instagram Oficial</a>
             </div>
         </div>
     </header>
@@ -211,7 +212,10 @@
                     <p class="mb-1">Dirección: {{ escuela.direccion }}</p>
                     <p class="mb-1">Teléfono: {{ escuela.telefono }}</p>
                     <p class="mb-1">Correo: {{ escuela.correo }}</p>
+                    <div class="d-flex flex-column align-items-center align-items-md-end gap-1">
                     <a href="{{ escuela.facebook_url }}" target="_blank" class="text-info text-decoration-none">Visitar Facebook Oficial</a>
+                    <a href="{{ escuela.instagram_url }}" target="_blank" class="text-info text-decoration-none">Visitar Instagram Oficial</a>
+                </div>
                 </div>
             </div>
         </div>

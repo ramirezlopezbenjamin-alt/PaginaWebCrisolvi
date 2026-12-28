@@ -1,6 +1,6 @@
 class Establecimiento:
     # El método __init__ se ejecuta automáticamente al crear el objeto (la ficha)
-    def __init__(self, nombre, lema, direccion, telefono, correo, directora, jornada, facebook_url):
+    def __init__(self, nombre, lema, direccion, telefono, correo, directora, jornada, facebook_url, instagram_url):
         # self guarda cada dato dentro del propio objeto
         self.nombre = nombre
         self.lema = lema
@@ -10,6 +10,7 @@ class Establecimiento:
         self.directora = directora
         self.jornada = jornada
         self.facebook_url = facebook_url
+        self.instagram_url = instagram_url
 
 # Instanciamos (creamos) el objeto con los datos reales de Crisolvi
 escuela_crisolvi = Establecimiento(
@@ -20,7 +21,8 @@ escuela_crisolvi = Establecimiento(
     correo="ecrisolvi@gmail.com",
     directora="Carol Acuña Bravo",
     jornada="Lunes a Viernes de 08:00 a 14:00 hrs",
-    facebook_url="https://www.facebook.com/crisolvi.crisolvi/"
+    facebook_url="https://www.facebook.com/crisolvi.crisolvi/",
+    instagram_url="https://www.instagram.com/escuelacrisolviarica/"
 )
 
 
